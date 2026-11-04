@@ -67,7 +67,7 @@ Xue Yang°, **Peiyuan Zhang**, Yilun Zhu, Qihao Yang, Mingxin Liu, Xiangyu Zhao,
 
 **Youtu-Parsing-Omni Team**
 
-[📄 Paper](https://github.com/TencentCloudADP/youtu-parsing/blob/main/youtu_parsing_omni/paper/Youtu_Parsing_Omni.pdf) · [🌐 Project](https://github.com/TencentCloudADP/youtu-parsing/tree/main/youtu_parsing_omni)
+[📄 Paper](https://arxiv.org/abs/2610.39301) · [🌐 Project](https://github.com/TencentCloudADP/youtu-parsing/tree/main/youtu_parsing_omni)
 
 </div>
 </div>
