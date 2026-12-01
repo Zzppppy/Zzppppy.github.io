@@ -19,11 +19,11 @@ redirect_from:
 
 I am a Ph.D. student at **Shanghai Jiao Tong University**, advised by [Prof. Xue Yang](https://yangxue.site/) and [Prof. Junchi Yan](https://scholar.google.com/citations?user=ga230VoAAAAJ&hl=en).
 
-- **Research Interests:** Computer Vision, Multimodal Learning, Visual Generation and Evaluation, and AI Agent
+- **Research Interests:** Computer Vision, MLLM / Agentic LLM, Generative AI and AI Evaluation
 - **Contact:** [peiyuanzhang@sjtu.edu.cn](mailto:peiyuanzhang@sjtu.edu.cn) · [peiyuanzhangwhu@whu.edu.cn](mailto:peiyuanzhangwhu@whu.edu.cn)
 
 # 🔥 News
-- *2026.10*: &nbsp;📌 RISEBench++ and Youtu-Parsing-Omni is now available on arXiv.
+- *2026.10*: &nbsp;📌 RISEBench++, EvaOmni and Youtu-Parsing-Omni is now available on arXiv.
 - *2026.08*: &nbsp;📌 FIRM-Video and Video-IFBench is now available on arXiv.
 - *2026.03*: &nbsp;📌 FIRM-Reward is now available on arXiv.
 - *2026.02*: &nbsp;📌 PWOOD is accepted by **CVPR**!
