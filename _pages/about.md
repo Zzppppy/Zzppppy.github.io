@@ -23,8 +23,8 @@ I am a Ph.D. student at **Shanghai Jiao Tong University**, advised by [Prof. Xue
 - **Contact:** [peiyuanzhang@sjtu.edu.cn](mailto:peiyuanzhang@sjtu.edu.cn) · [peiyuanzhangwhu@whu.edu.cn](mailto:peiyuanzhangwhu@whu.edu.cn)
 
 # 🔥 News
-- *2026.10*: &nbsp;📌 RISEBench++, EvaOmni and Youtu-Parsing-Omni is now available on arXiv.
-- *2026.08*: &nbsp;📌 FIRM-Video and Video-IFBench is now available on arXiv.
+- *2027.12*: &nbsp;📌 FIRM-Video is accepted by **AAAI**!
+- *2026.10*: &nbsp;📌 RISEBench++, EvaOmni, Video-IFBench and Youtu-Parsing-Omni is now available on arXiv.
 - *2026.03*: &nbsp;📌 FIRM-Reward is now available on arXiv.
 - *2026.02*: &nbsp;📌 PWOOD is accepted by **CVPR**!
 - *2025.09*: &nbsp;📌 RISEBench is accepted by **NeurIPS DB Track oral _<mark>(Top 0.35%)</mark>_**！
@@ -76,7 +76,7 @@ Xue Yang°, **Peiyuan Zhang**, Yilun Zhu, Qihao Yang, Mingxin Liu, Xiangyu Zhao,
 <div class='paper-box'>
 <div class='paper-box-image'>
 <div>
-<div class="badge">Under Review</div>
+<div class="badge">AAAI 2027</div>
 <img src='images/firm-video.png' alt="FIRM-Video" width="100%">
 </div>
 </div>
