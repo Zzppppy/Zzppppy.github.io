@@ -23,7 +23,7 @@ I am a Ph.D. student at **Shanghai Jiao Tong University**, advised by [Prof. Xue
 - **Contact:** [peiyuanzhang@sjtu.edu.cn](mailto:peiyuanzhang@sjtu.edu.cn) · [peiyuanzhangwhu@whu.edu.cn](mailto:peiyuanzhangwhu@whu.edu.cn)
 
 # 🔥 News
-- *2027.12*: &nbsp;📌 FIRM-Video is accepted by **AAAI**!
+- *2026.12*: &nbsp;📌 FIRM-Video is accepted by **AAAI**!
 - *2026.10*: &nbsp;📌 RISEBench++ is now available on arXiv.
 - *2026.03*: &nbsp;📌 FIRM-Reward is now available on arXiv.
 - *2026.02*: &nbsp;📌 PWOOD is accepted by **CVPR**!
