@@ -97,7 +97,27 @@ Xue Yang°, **Peiyuan Zhang**, Yilun Zhu, Qihao Yang, Mingxin Liu, Xiangyu Zhao,
 <div class='paper-box-image'>
 <div>
 <div class="badge">Under Review</div>
-<img src='images/video-ifbench.png' alt="FIRM-Video" width="100%">
+<img src='images/evaomni.png' alt="EvaOmni" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+### EvaOmni: An Evidence-Grounded Benchmark for Audio-Visual Reasoning
+
+Xiaoxing Hu^, Wenxi Yao^, Chaoyuan Shi^, Ziqi Ye^, Xiaorong Guo, Peixuan Li, Zhuoran Sun, Ziyang Gong, **Peiyuan Zhang**, Mingxin Liu, Shuran Ma, Hongbo Liu, Xiaomin Yu, Yu Tian, Wentao Wang, Zhenjie Yang, Jian Hu, Yunhang Shen, Haoyu Cao, Xue Yang°
+
+[📄 Paper](https://arxiv.org/pdf/2610.28444) · [🌐 Project](https://xiaoxing2001.github.io/EvaOmni.github.io/)
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
+<div class="badge">Under Review</div>
+<img src='images/video-ifbench.png' alt="Video-IFBench" width="100%">
 </div>
 </div>
 
