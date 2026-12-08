@@ -24,7 +24,7 @@ I am a Ph.D. student at **Shanghai Jiao Tong University**, advised by [Prof. Xue
 
 # 🔥 News
 - *2027.12*: &nbsp;📌 FIRM-Video is accepted by **AAAI**!
-- *2026.10*: &nbsp;📌 RISEBench++, EvaOmni, Video-IFBench and Youtu-Parsing-Omni is now available on arXiv.
+- *2026.10*: &nbsp;📌 RISEBench++ is now available on arXiv.
 - *2026.03*: &nbsp;📌 FIRM-Reward is now available on arXiv.
 - *2026.02*: &nbsp;📌 PWOOD is accepted by **CVPR**!
 - *2025.09*: &nbsp;📌 RISEBench is accepted by **NeurIPS DB Track oral _<mark>(Top 0.35%)</mark>_**！
@@ -236,3 +236,4 @@ Yi Yu^, Botao Ren^, **Peiyuan Zhang^**, Mingxin Liu, Junwei Luo, Shaofeng Zhang,
 # 🧑‍💻 Internships
 - *2023.12 - 2025.06*, WHU SkyEarth
 - *2025.12 - 2026.10*, Tencent YouTu Lab
+- *2026.12 - Now*, KOKONI
