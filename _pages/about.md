@@ -23,6 +23,7 @@ I am a Ph.D. student at **Shanghai Jiao Tong University**, advised by [Prof. Xue
 - **Contact:** [peiyuanzhang@sjtu.edu.cn](mailto:peiyuanzhang@sjtu.edu.cn) · [peiyuanzhangwhu@whu.edu.cn](mailto:peiyuanzhangwhu@whu.edu.cn)
 
 # 🔥 News
+- *2026.12*: &nbsp;📌 C³-Edit is now available on arXiv.
 - *2026.12*: &nbsp;📌 FIRM-Video is accepted by **AAAI**!
 - *2026.10*: &nbsp;📌 RISEBench++ is now available on arXiv.
 - *2026.03*: &nbsp;📌 FIRM-Reward is now available on arXiv.
@@ -32,6 +33,26 @@ I am a Ph.D. student at **Shanghai Jiao Tong University**, advised by [Prof. Xue
 - *2025.02*: &nbsp;📌 Point2RBox-v2 is accepted by **CVPR**！
 
 # 📝 Selected Publications
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
+<div class="badge">Under Review</div>
+<img src='images/c3edit.png' alt="C³-Edit" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+### C³-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions
+
+**Peiyuan Zhang**, Qiuwei Ren, Xueying Li, Yibo Wang, Wenhui Jin, Hongbo Liu, Ningjing Liu, Xiangyu Zhao, Pengfei Chen, Yu Tian, Shaofeng Zhang, Zhihang Zhong, Xue Yang°
+
+[📄 Paper](https://arxiv.org/html/2612.16893) · [🌐 Project](https://github.com/VisionXLab/C3-Edit)
+
+</div>
+</div>
+
 
 <div class='paper-box'>
 <div class='paper-box-image'>
